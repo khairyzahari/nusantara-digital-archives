@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nusantara Digital Archives &amp; Heritage Centre (NDAHC) | Home</title>
+  <meta name="description" content="Nusantara Digital Archives & Heritage Centre preserves and provides open digital access to Malay manuscripts, cartography, archival photographs, artefacts, and oral history.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Accessibility & Institutional Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-bar-inner">
+      <div class="utility-hours">
+        <span>Reading Room: Tue–Sun, 09:00–17:30 MYT</span>
+        <span aria-hidden="true">|</span>
+        <span>Shah Alam, Selangor</span>
+      </div>
+      <div class="utility-controls" role="group" aria-label="Display accessibility preferences">
+        <span class="utility-label">Text Size:</span>
+        <button type="button" class="util-btn" data-font-btn="sm" aria-pressed="false" aria-label="Small text size">A-</button>
+        <button type="button" class="util-btn" data-font-btn="md" aria-pressed="true" aria-label="Default text size">A</button>
+        <button type="button" class="util-btn" data-font-btn="lg" aria-pressed="false" aria-label="Large text size">A+</button>
+        <button type="button" class="util-btn" data-contrast-btn aria-pressed="false">High Contrast</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">
+        <img src="assets/images/logo.svg" alt="NDAHC institutional shield emblem" class="brand-logo" width="48" height="48">
+        <span class="brand-text">
+          <span class="brand-title">Nusantara Digital Archives</span>
+          <span class="brand-subtitle">&amp; Heritage Centre (NDAHC)</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+        <span aria-hidden="true">☰</span> Menu
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li class="nav-item active"><a href="index.html" class="nav-link" aria-current="page">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+          <li class="nav-item has-dropdown">
+            <button type="button" class="dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+              Digital Collections
+              <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="collections.html">All Digital Collections <span>18</span></a></li>
+              <li class="dropdown-divider" role="separator"></li>
+              <li><a href="collections.html?category=Manuscripts">Jawi Manuscripts <span>4</span></a></li>
+              <li><a href="collections.html?category=Cartography">Historical Cartography <span>3</span></a></li>
+              <li><a href="collections.html?category=Photographs">Archival Photographs <span>4</span></a></li>
+              <li><a href="collections.html?category=Artefacts">Heritage Artefacts <span>4</span></a></li>
+              <li><a href="collections.html?category=Oral%20History">Oral History Audio <span>3</span></a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="exhibitions.html" class="nav-link">Online Exhibitions</a></li>
+          <li class="nav-item"><a href="resources.html" class="nav-link">Resources</a></li>
+          <li class="nav-item"><a href="services.html" class="nav-link">Services &amp; Facilities</a></li>
+          <li class="nav-item"><a href="news.html" class="nav-link">News &amp; Events</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="heroHeading">
+      <img src="assets/images/hero-archive.jpg" alt="Warm-lit Nusantara Digital Archives reading room and heritage timber exhibition hall" class="hero-bg">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <span class="eyebrow">Preserving Memory · Empowering Scholarship</span>
+        <h1 id="heroHeading">Safeguarding the Documentary &amp; Cultural Memory of the Nusantara</h1>
+        <p class="hero-lead">
+          Explore digitised Jawi court manuscripts, portolan maritime charts, historic Straits photographs, royal textile regalia, and community oral histories preserved to international archival standards.
+        </p>
+
+        <form id="heroSearchForm" class="hero-search-form" role="search" aria-label="Quick search across digital archives">
+          <label for="heroSearchInput" class="sr-only">Search archival records by keyword, call number, or historical place</label>
+          <input id="heroSearchInput" type="search" name="q" placeholder="Search manuscripts, Malacca maps, Songket, call numbers (e.g. Jawi, 1957)...">
+          <button type="submit" class="btn btn-accent">Search Archives</button>
+        </form>
+
+        <div class="hero-actions">
+          <a href="collections.html" class="btn btn-primary">Browse Digital Collections</a>
+          <a href="exhibitions.html" class="btn btn-outline-light">Explore Online Exhibitions</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Institutional Impact Metrics -->
+    <section class="metrics-strip" aria-label="Archival holdings summary">
+      <div class="container metrics-grid">
+        <div>
+          <span class="metric-value">14,800+</span>
+          <span class="metric-label">Digitised Archival Folios &amp; Prints</span>
+        </div>
+        <div>
+          <span class="metric-value">5</span>
+          <span class="metric-label">Core Heritage Collection Disciplines</span>
+        </div>
+        <div>
+          <span class="metric-value">600 PPI</span>
+          <span class="metric-label">FADGI 4-Star Preservation Imaging</span>
+        </div>
+        <div>
+          <span class="metric-value">100%</span>
+          <span class="metric-label">Open Educational Discovery Access</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Exhibitions Image Carousel -->
+    <section class="section" aria-labelledby="carouselHeading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Curated Highlights</span>
+            <h2 id="carouselHeading">Featured Archival Exhibitions &amp; Treasures</h2>
+            <p class="lead">Step inside NDAHC's curated digital galleries showcasing rare manuscripts, maritime charts, and living craft traditions.</p>
+          </div>
+          <a href="exhibitions.html" class="btn btn-outline">View All Exhibitions</a>
+        </div>
+
+        <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Featured exhibitions slideshow">
+          <div class="carousel-viewport">
+            <div class="carousel-track">
+              <article class="carousel-slide">
+                <div class="carousel-slide-media">
+                  <img src="assets/images/col-jawi-manuscript.jpg" alt="Open 18th-century illuminated Malay Jawi manuscript with gold floral borders">
+                </div>
+                <div class="carousel-slide-body">
+                  <span class="eyebrow">Digital Manuscript Vault · c. 1758</span>
+                  <h3>Illuminated Jawi Codices of the Riau-Lingga Courts</h3>
+                  <p>Examine gold-leaf <em>awan larat</em> illuminations, classical Malay jurisprudence, and epistolary diplomacy captured via cold-light planetary imaging.</p>
+                  <div><a href="collections.html?item=NDAHC-MS-001" class="btn btn-accent">Inspect Manuscript Folio</a></div>
+                </div>
+              </article>
+
+              <article class="carousel-slide">
+                <div class="carousel-slide-media">
+                  <img src="assets/images/col-straits-map.jpg" alt="17th-century hand-tinted parchment nautical map of the Malay Peninsula and Nusantara archipelago">
+                </div>
+                <div class="carousel-slide-body">
+                  <span class="eyebrow">Flagship Exhibition · 1692–1889</span>
+                  <h3>Monsoons &amp; Maps: Navigating the Straits of Malacca</h3>
+                  <p>Trace historic portolan wind-rose charts, perahu pinisi anchorage plates, and riverine cadastral surveys across the maritime archipelago.</p>
+                  <div><a href="exhibitions.html" class="btn btn-accent">Enter Maritime Exhibition</a></div>
+                </div>
+              </article>
+
+              <article class="carousel-slide">
+                <div class="carousel-slide-media">
+                  <img src="assets/images/col-songket-textile.jpg" alt="Royal Malay gold-thread Songket silk textile on unbleached archival linen">
+                </div>
+                <div class="carousel-slide-body">
+                  <span class="eyebrow">Material Culture Showcase · 1848–1938</span>
+                  <h3>Threads of Sovereignty &amp; Royal Court Regalia</h3>
+                  <p>Discover Terengganu gold-brocaded <em>Songket</em> textiles, Pahang royal weaves, and Perak forged <em>pamor</em> ceremonial keris blades.</p>
+                  <div><a href="collections.html?category=Artefacts" class="btn btn-accent">Explore Heritage Artefacts</a></div>
+                </div>
+              </article>
+
+              <article class="carousel-slide">
+                <div class="carousel-slide-media">
+                  <img src="assets/images/col-conservation-lab.jpg" alt="Conservator wearing white cotton gloves digitising a 19th-century leather ledger">
+                </div>
+                <div class="carousel-slide-body">
+                  <span class="eyebrow">Behind the Vault · ISO &amp; OAIS Standards</span>
+                  <h3>Inside Our Tropical Paper Conservation &amp; Digitisation Lab</h3>
+                  <p>Learn how NDAHC archivists de-acidify brittle rag paper, stabilise iron-gall ink, and preserve long-term digital surrogates.</p>
+                  <div><a href="services.html" class="btn btn-accent">Explore Lab Services</a></div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="carousel-controls">
+            <div class="carousel-btn-group">
+              <button type="button" class="carousel-btn" data-carousel-prev aria-label="Previous featured slide">← Previous</button>
+              <button type="button" class="carousel-btn" data-carousel-next aria-label="Next featured slide">Next →</button>
+              <button type="button" class="carousel-btn" data-carousel-toggle aria-pressed="false">Pause Slideshow</button>
+            </div>
+            <div class="carousel-dots" role="tablist" aria-label="Choose a slide"></div>
+            <span class="sr-only" aria-live="polite" data-carousel-status>Slide 1 of 4</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore by Collection Category -->
+    <section class="section section-alt" aria-labelledby="categoriesHeading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Information Architecture</span>
+            <h2 id="categoriesHeading">Browse Collections by Discipline</h2>
+            <p class="lead">Every archival item is indexed with call numbers, historical provenance, material descriptors, and ready-to-copy APA citations.</p>
+          </div>
+          <a href="collections.html" class="btn btn-primary">Open Full Catalogue</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-media">
+              <img src="assets/images/col-jawi-manuscript.jpg" alt="Illuminated Jawi manuscript spread" loading="lazy">
+            </div>
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-accent">Manuscripts</span><span>1758–1882</span></div>
+              <h3 class="card-title">Jawi Manuscripts &amp; Royal Epistles</h3>
+              <p class="card-text">Classical hikayat literature, maritime legal codices, traditional medical compendia (<em>Kitab Tibb</em>), and royal sealed letters.</p>
+              <div class="card-footer">
+                <span>4 Featured Records</span>
+                <a href="collections.html?category=Manuscripts" class="btn btn-sm btn-outline">Browse Manuscripts</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="assets/images/col-straits-map.jpg" alt="Antique Straits of Malacca parchment chart" loading="lazy">
+            </div>
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-accent">Cartography</span><span>1692–1889</span></div>
+              <h3 class="card-title">Historical Maps &amp; Maritime Plates</h3>
+              <p class="card-text">Portolan navigation charts, Klang Valley land survey plans, and lithographs documenting regional port towns and shipping routes.</p>
+              <div class="card-footer">
+                <span>3 Featured Records</span>
+                <a href="collections.html?category=Cartography" class="btn btn-sm btn-outline">Browse Cartography</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="assets/images/col-shophouse-photo.jpg" alt="1920s archival photograph of Straits shophouses" loading="lazy">
+            </div>
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-accent">Photographs</span><span>1924–2025</span></div>
+              <h3 class="card-title">Archival Photography &amp; Civic Views</h3>
+              <p class="card-text">Glass-plate and silver gelatin prints recording early twentieth-century Straits streets, pre-Merdeka civic landmarks, and conservation work.</p>
+              <div class="card-footer">
+                <span>4 Featured Records</span>
+                <a href="collections.html?category=Photographs" class="btn btn-sm btn-outline">Browse Photographs</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- News & Services Spotlight -->
+    <section class="section" aria-labelledby="newsSpotlightHeading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Centre Updates</span>
+            <h2 id="newsSpotlightHeading">Latest News, Symposia &amp; Research Services</h2>
+            <p class="lead">Stay informed on new archival acquisitions, public preservation workshops, and Reading Room booking services.</p>
+          </div>
+          <a href="news.html" class="btn btn-outline">All News &amp; Events</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-media">
+              <img src="assets/images/col-independence-archive.jpg" alt="Historic 1950s Kuala Lumpur civic heritage square" loading="lazy">
+            </div>
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-teal">Oral History</span><span>Audio + Transcripts</span></div>
+              <h3 class="card-title">Living Memory Sound Repository</h3>
+              <p class="card-text">Listen to digitised master shipwright interviews, Merdeka Eve reminiscences, and classical Terengganu gamelan demonstrations.</p>
+              <div class="card-footer">
+                <span>WAV Archival Transfers</span>
+                <a href="resources.html#oral-history" class="btn btn-sm btn-outline">Listen Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="assets/images/col-keris-artefact.jpg" alt="Ceremonial Malay Keris artefact on dark museum linen" loading="lazy">
+            </div>
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-accent">Public Workshop</span><span>22 Jan 2027</span></div>
+              <h3 class="card-title">Heirloom Conservation &amp; Family Archives Clinic</h3>
+              <p class="card-text">Bring photographs and historic documents for non-invasive assessment and tropical storage advice from NDAHC conservators.</p>
+              <div class="card-footer">
+                <span>Level 2 Studio</span>
+                <a href="news.html" class="btn btn-sm btn-outline">Event Details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="assets/images/col-maritime-vessel.jpg" alt="19th-century sepia lithograph of Nusantara vessels" loading="lazy">
+            </div>
+            <div class="card-body">
+              <div class="card-meta"><span class="badge badge-teal">Reading Room</span><span>By Appointment</span></div>
+              <h3 class="card-title">Request Archival Viewing or High-Res Scans</h3>
+              <p class="card-text">Students, genealogists, and educators can submit Reading Room consultation bookings or request reproduction licences online.</p>
+              <div class="card-footer">
+                <span>2-Day Response</span>
+                <a href="contact.html#request-form" class="btn btn-sm btn-primary">Submit Request</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Nusantara Digital Archives &amp; Heritage Centre</h2>
+          <p>An independent archival repository and heritage research centre dedicated to collecting, preserving, and widening digital access to the documentary memory of Malaysia and the Nusantara region.</p>
+          <p class="mono">ISAD(G) · Dublin Core · OAIS Compliant</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About NDAHC &amp; Governance</a></li>
+            <li><a href="exhibitions.html">Online Exhibitions &amp; Timeline</a></li>
+            <li><a href="resources.html">Research &amp; Jawi Guides</a></li>
+            <li><a href="services.html">Services &amp; Conservation Lab</a></li>
+            <li><a href="news.html">News &amp; Symposia</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Digital Collections</h3>
+          <ul class="footer-links">
+            <li><a href="collections.html">All Archival Records</a></li>
+            <li><a href="collections.html?category=Manuscripts">Jawi Manuscripts</a></li>
+            <li><a href="collections.html?category=Cartography">Historical Cartography</a></li>
+            <li><a href="collections.html?category=Photographs">Archival Photographs</a></li>
+            <li><a href="collections.html?category=Artefacts">Heritage Artefacts</a></li>
+            <li><a href="collections.html?category=Oral%20History">Oral History Audio</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Visit &amp; Contact</h3>
+          <p>No. 14, Persiaran Warisan, Seksyen 14,<br>40000 Shah Alam, Selangor, Malaysia</p>
+          <p>Tel: +603-5510 4820<br>Email: <a href="mailto:reference@ndahc.org.my" style="color:var(--color-accent-light);">reference@ndahc.org.my</a></p>
+          <a href="contact.html#request-form" class="btn btn-sm btn-accent">Book Reading Room</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Nusantara Digital Archives &amp; Heritage Centre (NDAHC). Academic Project for UiTM IMD318.</span>
+        <span>All original archival artwork generated for educational attribution. Accessible WCAG 2.1 AA Design.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

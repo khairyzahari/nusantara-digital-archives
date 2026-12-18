@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Collections Catalogue | NDAHC</title>
+  <meta name="description" content="Search, filter, paginate, and inspect digitised Jawi manuscripts, historical maps, photographs, artefacts, and oral history recordings at NDAHC.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="utility-bar">
+    <div class="container utility-bar-inner">
+      <div class="utility-hours">
+        <span>Reading Room: Tue–Sun, 09:00–17:30 MYT</span>
+        <span aria-hidden="true">|</span>
+        <span>Shah Alam, Selangor</span>
+      </div>
+      <div class="utility-controls" role="group" aria-label="Display accessibility preferences">
+        <span class="utility-label">Text Size:</span>
+        <button type="button" class="util-btn" data-font-btn="sm" aria-pressed="false" aria-label="Small text size">A-</button>
+        <button type="button" class="util-btn" data-font-btn="md" aria-pressed="true" aria-label="Default text size">A</button>
+        <button type="button" class="util-btn" data-font-btn="lg" aria-pressed="false" aria-label="Large text size">A+</button>
+        <button type="button" class="util-btn" data-contrast-btn aria-pressed="false">High Contrast</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">
+        <img src="assets/images/logo.svg" alt="NDAHC institutional shield emblem" class="brand-logo" width="48" height="48">
+        <span class="brand-text">
+          <span class="brand-title">Nusantara Digital Archives</span>
+          <span class="brand-subtitle">&amp; Heritage Centre (NDAHC)</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav"><span aria-hidden="true">☰</span> Menu</button>
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+          <li class="nav-item has-dropdown active">
+            <button type="button" class="dropdown-trigger" aria-expanded="false" aria-haspopup="true" aria-current="page">
+              Digital Collections
+              <svg class="chevron-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="collections.html">All Digital Collections <span>18</span></a></li>
+              <li class="dropdown-divider" role="separator"></li>
+              <li><a href="collections.html?category=Manuscripts">Jawi Manuscripts <span>4</span></a></li>
+              <li><a href="collections.html?category=Cartography">Historical Cartography <span>3</span></a></li>
+              <li><a href="collections.html?category=Photographs">Archival Photographs <span>4</span></a></li>
+              <li><a href="collections.html?category=Artefacts">Heritage Artefacts <span>4</span></a></li>
+              <li><a href="collections.html?category=Oral%20History">Oral History Audio <span>3</span></a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="exhibitions.html" class="nav-link">Online Exhibitions</a></li>
+          <li class="nav-item"><a href="resources.html" class="nav-link">Resources</a></li>
+          <li class="nav-item"><a href="services.html" class="nav-link">Services &amp; Facilities</a></li>
+          <li class="nav-item"><a href="news.html" class="nav-link">News &amp; Events</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Dynamic Breadcrumb Navigation -->
+  <nav class="breadcrumb-bar" aria-label="Breadcrumb">
+    <div class="container">
+      <ol class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li>
+        <li id="breadcrumbCurrent" aria-current="page">Digital Collections</li>
+      </ol>
+    </div>
+  </nav>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow">Open Repository Portal</span>
+      <h1>Digital Collections Catalogue</h1>
+      <p>Search 18 curated archival items across five heritage disciplines. Filter by theme, historical period, or material carrier, and click any record to open the enlarged Lightbox viewer and APA citation generator.</p>
+    </div>
+  </section>
+
+  <main id="main-content" class="section">
+    <div class="container" id="catalogueSection">
+      <div class="catalogue-layout">
+        <!-- Sidebar Navigation (Faceted Exploration) -->
+        <aside class="sidebar-nav" aria-label="Collection facet filters">
+          <div class="sidebar-header">
+            <h2>Browse Facets</h2>
+            <button type="button" id="clearFiltersBtn" class="btn btn-sm btn-outline">Reset</button>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-group-title">Collection Theme</div>
+            <ul class="filter-list">
+              <li><button type="button" class="filter-btn" data-filter-type="category" data-filter-value="All" aria-pressed="true"><span>All Themes</span><span class="filter-count">18</span></button></li>
+              <li><button type="button" class="filter-btn" data-filter-type="category" data-filter-value="Manuscripts" aria-pressed="false"><span>Manuscripts</span><span class="filter-count">4</span></button></li>
+              <li><button type="button" class="filter-btn" data-filter-type="category" data-filter-value="Cartography" aria-pressed="false"><span>Cartography</span><span class="filter-count">3</span></button></li>
+              <li><button type="button" class="filter-btn" data-filter-type="category" data-filter-value="Photographs" aria-pressed="false"><span>Photographs</span><span class="filter-count">4</span></button></li>
+              <li><button type="button" class="filter-btn" data-filter-type="category" data-filter-value="Artefacts" aria-pressed="false"><span>Artefacts</span><span class="filter-count">4</span></button></li>
+              <li><button type="button" class="filter-btn" data-filter-type="category" data-filter-value="Oral History" aria-pressed="false"><span>Oral History</span><span class="filter-count">3</span></button></li>
+            </ul>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-group-title">Historical Period</div>
+            <ul class="filter-list">
+              <li><button type="button" class="filter-btn" data-filter-type="era" data-filter-value="All" aria-pressed="true"><span>All Eras</span><span class="filter-count">18</span></button></li>
+              <li><button type="button" class="filter-btn" data-filter-type="era" data-filter-value="Pre-1800" aria-pressed="false"><span>Pre-1800</span><span class="filter-count">3</span></button></li>
+              <li><button type="button" class="filter-btn" data-filter-type="era" data-filter-value="1800–1900" aria-pressed="false"><span>1800–1900</span><span class="filter-count">7</span></button></li>
+              <li><button type="button" class="filter-btn" data-filter-type="era" data-filter-value="1901–1957" aria-pressed="false"><span>1901–1957</span><span class="filter-count">4</span></button></li>
+              <li><button type="button" class="filter-btn" data-filter-type="era" data-filter-value="1958–Present" aria-pressed="false"><span>1958–Present</span><span class="filter-count">4</span></button></li>
+            </ul>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-group-title">Material Carrier</div>
+            <ul class="filter-list">
+              <li><button type="button" class="filter-btn" data-filter-type="material" data-filter-value="All" aria-pressed="true"><span>All Materials</span><span class="filter-count">18</span></button></li>
+              <li><button type="button" class="filter-btn" data-filter-type="material" data-filter-value="Paper & Ink" aria-pressed="false"><span>Paper &amp; Ink</span><span class="filter-count">5</span></button></li>
+              <li><button type="button" class="filter-btn" data-filter-type="material" data-filter-value="Parchment & Linen" aria-pressed="false"><span>Parchment &amp; Linen</span><span class="filter-count">2</span></button></li>
+              <li><button type="button" class="filter-btn" data-filter-type="material" data-filter-value="Silver Gelatin Print" aria-pressed="false"><span>Silver Gelatin Print</span><span class="filter-count">4</span></button></li>
+              <li><button type="button" class="filter-btn" data-filter-type="material" data-filter-value="Textile & Metalwork" aria-pressed="false"><span>Textile &amp; Metalwork</span><span class="filter-count">4</span></button></li>
+              <li><button type="button" class="filter-btn" data-filter-type="material" data-filter-value="Audio Recording" aria-pressed="false"><span>Audio Recording</span><span class="filter-count">3</span></button></li>
+            </ul>
+          </div>
+
+          <!-- Personal Reading List -->
+          <div class="reading-list-panel">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <strong style="font-size:var(--fs-sm); color:var(--color-primary);">Saved Reading List</strong>
+              <span class="badge badge-teal" id="readingListCount">0</span>
+            </div>
+            <ul id="readingListItems" class="reading-list-items"></ul>
+          </div>
+        </aside>
+
+        <!-- Main Catalogue Column -->
+        <div>
+          <div class="catalogue-toolbar">
+            <div class="toolbar-row">
+              <form id="archiveSearchForm" class="search-box" role="search" aria-label="Filter digital collections by keyword">
+                <label for="archiveSearchInput" class="sr-only">Search digital archival records</label>
+                <input id="archiveSearchInput" type="search" class="search-input" placeholder="Search by keyword, title, creator, provenance, or call no. (e.g. Songket, Jawi, 1889)...">
+                <button type="submit" class="btn btn-primary">Search</button>
+              </form>
+
+              <div class="sort-wrap">
+                <label for="archiveSortSelect">Sort by:</label>
+                <select id="archiveSortSelect" class="select-input" style="width:auto;">
+                  <option value="year-asc">Chronological (Oldest First)</option>
+                  <option value="year-desc">Chronological (Newest First)</option>
+                  <option value="title-asc">Title (A–Z)</option>
+                  <option value="id-asc">Call Number (Ascending)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="toolbar-row">
+              <div id="resultsStatus" class="results-status" aria-live="polite">Loading archival records...</div>
+              <div id="activeFilters" class="active-filters"></div>
+            </div>
+          </div>
+
+          <!-- Interactive Image Gallery -->
+          <div id="collectionsGallery" class="grid-3" aria-label="Archival records gallery"></div>
+
+          <!-- Pagination Navigation -->
+          <nav id="collectionsPagination" class="pagination-nav" aria-label="Catalogue pagination"></nav>
+        </div>
+      </div>
+
+      <!-- Collection Summary Table -->
+      <section class="section-sm" style="margin-top: 2.5rem;" aria-labelledby="fondsTableHeading">
+        <h2 id="fondsTableHeading">Archival Fonds Overview &amp; Digitisation Status</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Summary of NDAHC Digital Collection Series (2026 Inventory)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Series Prefix</th>
+                <th scope="col">Collection Discipline</th>
+                <th scope="col">Date Span</th>
+                <th scope="col">Primary Preservation Format</th>
+                <th scope="col">Access Policy</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" class="mono">NDAHC-MS</th>
+                <td>Jawi Manuscripts &amp; Diplomatic Epistles</td>
+                <td>1758–1882</td>
+                <td>600 PPI Uncompressed TIFF</td>
+                <td>Open Educational Access</td>
+              </tr>
+              <tr>
+                <th scope="row" class="mono">NDAHC-CT</th>
+                <td>Cartography, Portolan Charts &amp; Lithographs</td>
+                <td>1692–1889</td>
+                <td>600 PPI Georeferenced TIFF</td>
+                <td>CC BY-NC 4.0 / Public Domain</td>
+              </tr>
+              <tr>
+                <th scope="row" class="mono">NDAHC-PH</th>
+                <td>Silver Gelatin &amp; Civic Documentary Photographs</td>
+                <td>1924–2025</td>
+                <td>800 PPI Glass-Plate / Print Master</td>
+                <td>Public Domain / Open Heritage</td>
+              </tr>
+              <tr>
+                <th scope="row" class="mono">NDAHC-AR</th>
+                <td>Royal Songket Textiles &amp; Ceremonial Keris</td>
+                <td>1848–1938</td>
+                <td>Studio Multi-Angle RAW + TIFF</td>
+                <td>CC BY-NC-ND 4.0</td>
+              </tr>
+              <tr>
+                <th scope="row" class="mono">NDAHC-OH</th>
+                <td>Oral Traditions &amp; Ethnomusicology Field Audio</td>
+                <td>1976–1997</td>
+                <td>96kHz / 24-bit Broadcast WAV</td>
+                <td>CC BY-NC 4.0 (With Transcript)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Image Lightbox Modal -->
+  <div id="archiveLightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-labelledby="lbTitle" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <div class="lightbox-media">
+        <img id="lbImage" src="" alt="">
+      </div>
+      <div class="lightbox-body">
+        <div class="lightbox-top">
+          <div>
+            <span class="badge badge-accent mono" id="lbId">NDAHC-MS-001</span>
+            <h2 id="lbTitle" style="margin-top:0.4rem; margin-bottom:0.2rem; font-size:1.5rem;">Record Title</h2>
+          </div>
+          <button type="button" id="lbCloseBtn" class="lightbox-close" aria-label="Close lightbox">Close ✕</button>
+        </div>
+
+        <p id="lbDescription" style="font-size:var(--fs-sm); margin-bottom:0;"></p>
+
+        <dl class="meta-dl">
+          <dt>Discipline</dt><dd id="lbCategory"></dd>
+          <dt>Date</dt><dd id="lbYear"></dd>
+          <dt>Material</dt><dd id="lbMaterial"></dd>
+          <dt>Creator</dt><dd id="lbCreator"></dd>
+          <dt>Provenance</dt><dd id="lbProvenance"></dd>
+          <dt>Rights</dt><dd id="lbRights"></dd>
+        </dl>
+
+        <div class="citation-box">
+          <strong>Suggested APA Citation:</strong>
+          <p id="lbCitation" style="margin:0.25rem 0 0.5rem;"></p>
+          <div style="display:flex; align-items:center; gap:0.65rem; flex-wrap:wrap;">
+            <button type="button" id="lbCopyCitationBtn" class="btn btn-sm btn-outline">Copy Citation</button>
+            <span id="lbCopyMsg" class="field-hint" aria-live="polite" style="color:var(--color-success); font-weight:700;"></span>
+          </div>
+        </div>
+
+        <div class="lightbox-nav">
+          <div style="display:flex; gap:0.45rem;">
+            <button type="button" id="lbPrevBtn" class="btn btn-sm btn-outline">← Previous Item</button>
+            <button type="button" id="lbNextBtn" class="btn btn-sm btn-outline">Next Item →</button>
+          </div>
+          <a href="contact.html#request-form" class="btn btn-sm btn-primary">Request High-Res / Viewing</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Nusantara Digital Archives &amp; Heritage Centre</h2>
+          <p>An independent archival repository and heritage research centre dedicated to collecting, preserving, and widening digital access to the documentary memory of Malaysia and the Nusantara region.</p>
+          <p class="mono">ISAD(G) · Dublin Core · OAIS Compliant</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About NDAHC &amp; Governance</a></li>
+            <li><a href="exhibitions.html">Online Exhibitions &amp; Timeline</a></li>
+            <li><a href="resources.html">Research &amp; Jawi Guides</a></li>
+            <li><a href="services.html">Services &amp; Conservation Lab</a></li>
+            <li><a href="news.html">News &amp; Symposia</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Digital Collections</h3>
+          <ul class="footer-links">
+            <li><a href="collections.html">All Archival Records</a></li>
+            <li><a href="collections.html?category=Manuscripts">Jawi Manuscripts</a></li>
+            <li><a href="collections.html?category=Cartography">Historical Cartography</a></li>
+            <li><a href="collections.html?category=Photographs">Archival Photographs</a></li>
+            <li><a href="collections.html?category=Artefacts">Heritage Artefacts</a></li>
+            <li><a href="collections.html?category=Oral%20History">Oral History Audio</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Visit &amp; Contact</h3>
+          <p>No. 14, Persiaran Warisan, Seksyen 14,<br>40000 Shah Alam, Selangor, Malaysia</p>
+          <p>Tel: +603-5510 4820<br>Email: <a href="mailto:reference@ndahc.org.my" style="color:var(--color-accent-light);">reference@ndahc.org.my</a></p>
+          <a href="contact.html#request-form" class="btn btn-sm btn-accent">Book Reading Room</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Nusantara Digital Archives &amp; Heritage Centre (NDAHC). Academic Project for UiTM IMD318.</span>
+        <span>All original archival artwork generated for educational attribution. Accessible WCAG 2.1 AA Design.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/collections.js"></script>
+</body>
+</html>

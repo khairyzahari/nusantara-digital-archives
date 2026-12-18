@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-labelledby="ndahcLogoTitle ndahcLogoDesc">
+  <title id="ndahcLogoTitle">Nusantara Digital Archives &amp; Heritage Centre Emblem</title>
+  <desc id="ndahcLogoDesc">An archival indigo octagonal shield framing a golden eight-pointed Bintang Nusantara star above an open manuscript codex.</desc>
+  <!-- Outer Institutional Shield -->
+  <polygon points="60,6 98,22 114,60 98,98 60,114 22,98 6,60 22,22" fill="#142B42" stroke="#B58428" stroke-width="3"/>
+  <polygon points="60,13 93,27 107,60 93,93 60,107 27,93 13,60 27,27" fill="none" stroke="#B58428" stroke-width="1" stroke-opacity="0.55"/>
+  <!-- Eight-pointed Bintang Nusantara Star -->
+  <g transform="translate(60,44)">
+    <polygon points="0,-20 5,-5 20,0 5,5 0,20 -5,5 -20,0 -5,-5" fill="#B58428"/>
+    <polygon points="0,-14 3.5,-3.5 14,0 3.5,3.5 0,14 -3.5,3.5 -14,0 -3.5,-3.5" transform="rotate(45)" fill="#D9B15F"/>
+    <circle cx="0" cy="0" r="4" fill="#142B42"/>
+  </g>
+  <!-- Open Archival Manuscript Codex -->
+  <path d="M27,71 C38,67 50,69 60,76 C70,69 82,67 93,71 L93,88 C82,84 70,86 60,92 C50,86 38,84 27,88 Z" fill="#FBF8F3" stroke="#B58428" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="60" y1="76" x2="60" y2="92" stroke="#142B42" stroke-width="1.6"/>
+  <line x1="34" y1="76" x2="53" y2="79" stroke="#1E4D5C" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="34" y1="81" x2="53" y2="84" stroke="#1E4D5C" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="86" y1="76" x2="67" y2="79" stroke="#1E4D5C" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="86" y1="81" x2="67" y2="84" stroke="#1E4D5C" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
